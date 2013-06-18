@@ -34,8 +34,8 @@ Par exemple:
 {{!
   Sample object to inject in the template
     var table =  {
-      title: 'titre du tableau',
-      headers:[{value: 'First Name'},{value: 'LastName'}],
+      title: 'Title of the tab',
+      headers:[{value: 'Column 1'},{value: 'Column 2'}, {value: 'Column 3'}, {value: 'Column 4'}],
       collection: [
         {lineId: 1, value1:'ppppp', value2:'oooooo', value3: 'ssssssss', value4: 'sjchsjchsjch'},
         {lineId: 2, value1:'ppppp3', value2:'oooooo4', value3: 'ssssssss5', value4: 'sjchsjchsjch6'}
