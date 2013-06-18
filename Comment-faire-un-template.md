@@ -41,7 +41,7 @@ Par exemple:
         {lineId: 2, value1:'ppppp3', value2:'oooooo4', value3: 'ssssssss5', value4: 'sjchsjchsjch6'}
       ]
   };
-  //How to use the template and insert it i the dom.
+  //How to use the template and insert it in the dom.
   $('div#tableToShow').html(Handlebars.templates.table(table)); 
 }}
 ```
