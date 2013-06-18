@@ -1,6 +1,7 @@
 Faire un template avec le HTML à générer.
 Ensuite ajouter en bas dans un commentaire HandleBars un exemple d'appel au template avec des données.
 Par exemple:
+## Le code du template
 ```
 <table class="table table-hover">
   <caption>{{title}}</caption>
@@ -27,6 +28,9 @@ Par exemple:
    {{/each}}
   </tbody>
 </table>
+```
+## Exemple d'appel
+```
 {{!
   Sample object to inject in the template
     var table =  {
