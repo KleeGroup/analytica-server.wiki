@@ -1,4 +1,4 @@
-# Analytica - The Future of Software Monitoring ![](https://github.com/KleeGroup/analytica-server/blob/master/analytica-website/img/analytica-icon.png)
+# Analytica ![](https://github.com/KleeGroup/analytica-server/blob/master/analytica-website/img/analytica-icon.png)
 
 Analytica is an opensource Business Monitoring Utility. 
 
