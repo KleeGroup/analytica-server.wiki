@@ -22,7 +22,7 @@ Analytica is an opensource Business Monitoring Utility.
 
 ## How it works
 ###Client side 
-Using the spies (like Http Listners, Filters) Analytica collects tecnical and buiseness data. This data is called A KProcess. It stores the date, duration, location, type, category and a bunch of other metrics. Once collected, using a Connector it send it to the Analytica server or stores it locally.
+Using the spies (like Http Listners, Filters) Analytica collects tecnical and buiseness data. This data is called KProcess. It stores the date, duration, location, type, category and a bunch of other metrics. Once collected, using a Connector it send it to the Analytica server or stores it locally.
 
 ###Server side
 The server uses rest webservices for receiving the collected data. Once recieved the data is firstly stored in a file database (BerkleyDB). Look at it as a raw data storage. A seperate task will pull the freshly received data and insert it in a aggregator database (For the current version 1.3 we are using InfluxDB. It is a very fast time metrics oriented database). This aggregator database will store and index your data in the best ways possible.
