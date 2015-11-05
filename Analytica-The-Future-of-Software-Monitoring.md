@@ -12,6 +12,7 @@ Analytica is an opensource Business Monitoring Utility.
    * A self sustained jar for the server side (no need for tomcat or apache)
    * A working html5 dashboard
    * A application simulator (museum) that will allow you to generate a lot of data very fast
+
 ## What doesn't it do
 ## How it works
 ## My first indicators in 5 minutes
